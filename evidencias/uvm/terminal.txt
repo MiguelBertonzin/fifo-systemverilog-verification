@@ -1,0 +1,52 @@
+XSim 2024.2 / UVM 1.2 — trechos das saídas de 30/11/2026
+Comandos individuais equivalentes ao laço usado na regressão.
+
+$ bash uvm/rodar.sh smoke
+[CICLO] c=1 rst=1 wr=0 rd=0 din=0 ocup=0->0 esperado=0 dout=0 empty=1 full=0
+[CICLO] c=2 rst=0 wr=1 rd=0 din=10 ocup=0->1 esperado=0 dout=0 empty=0 full=0
+[CICLO] c=3 rst=0 wr=1 rd=0 din=20 ocup=1->2 esperado=0 dout=0 empty=0 full=0
+[CICLO] c=4 rst=0 wr=1 rd=0 din=30 ocup=2->3 esperado=0 dout=0 empty=0 full=0
+[CICLO] c=5 rst=0 wr=0 rd=1 din=0 ocup=3->2 esperado=10 dout=10 empty=0 full=0
+[CICLO] c=6 rst=0 wr=0 rd=1 din=0 ocup=2->1 esperado=20 dout=20 empty=0 full=0
+[CICLO] c=7 rst=0 wr=0 rd=1 din=0 ocup=1->0 esperado=30 dout=30 empty=1 full=0
+[CICLO] c=8 rst=0 wr=0 rd=1 din=0 ocup=0->0 esperado=30 dout=30 empty=1 full=0
+[FIFO_OK] caso=smoke ciclos=8 escritas=3 leituras=3
+UVM_ERROR :    0
+UVM_FATAL :    0
+PASS smoke (semente 10)
+
+$ bash uvm/rodar.sh dirigido
+[FIFO_OK] caso=dirigido ciclos=150 escritas=101 leituras=97
+UVM_ERROR :    0
+UVM_FATAL :    0
+PASS dirigido (semente 10)
+
+$ bash uvm/rodar.sh aleatorio 10
+[FIFO_OK] caso=aleatorio ciclos=350 escritas=197 leituras=193
+UVM_ERROR :    0
+UVM_FATAL :    0
+PASS aleatorio (semente 10)
+
+$ bash uvm/rodar.sh aleatorio 20
+[FIFO_OK] caso=aleatorio ciclos=350 escritas=199 leituras=195
+UVM_ERROR :    0
+UVM_FATAL :    0
+PASS aleatorio (semente 20)
+
+$ bash uvm/rodar.sh aleatorio 30
+[FIFO_OK] caso=aleatorio ciclos=350 escritas=207 leituras=203
+UVM_ERROR :    0
+UVM_FATAL :    0
+PASS aleatorio (semente 30)
+
+$ bash uvm/rodar.sh aleatorio 40
+[FIFO_OK] caso=aleatorio ciclos=350 escritas=190 leituras=186
+UVM_ERROR :    0
+UVM_FATAL :    0
+PASS aleatorio (semente 40)
+
+$ bash uvm/rodar.sh aleatorio 50
+[FIFO_OK] caso=aleatorio ciclos=350 escritas=199 leituras=195
+UVM_ERROR :    0
+UVM_FATAL :    0
+PASS aleatorio (semente 50)

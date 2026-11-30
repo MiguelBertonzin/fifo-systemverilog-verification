@@ -1,0 +1,8 @@
+caso,semente,ciclos,escritas_aceitas,leituras_aceitas,uvm_error,uvm_fatal,resultado
+smoke,10,8,3,3,0,0,PASS
+dirigido,10,150,101,97,0,0,PASS
+aleatorio,10,350,197,193,0,0,PASS
+aleatorio,20,350,199,195,0,0,PASS
+aleatorio,30,350,207,203,0,0,PASS
+aleatorio,40,350,190,186,0,0,PASS
+aleatorio,50,350,199,195,0,0,PASS

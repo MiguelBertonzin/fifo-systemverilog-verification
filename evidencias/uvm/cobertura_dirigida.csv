@@ -1,0 +1,13 @@
+occupancy,request,systemverilog_hit_count,uvm_hit_count
+fifo_empty,idle,1,1
+fifo_empty,read_only,10,10
+fifo_empty,write_only,10,10
+fifo_empty,read_write,1,1
+fifo_partial,idle,1,1
+fifo_partial,read_only,30,30
+fifo_partial,write_only,25,25
+fifo_partial,read_write,65,65
+fifo_full,idle,1,1
+fifo_full,read_only,1,1
+fifo_full,write_only,1,1
+fifo_full,read_write,1,1

@@ -36,4 +36,18 @@ python3 fifo-lab/rodar.py regressao
 
 O script usa `rtl/fifo.sv` e `tb/tb_fifo_scoreboard.sv`. Os modos `dirigido` e `regressao` aplicam os estímulos de `fifo-lab/estimulos.svh` e as assertions a uma cópia do testbench. Cada execução imprime o caminho da pasta com as fontes compiladas, os logs, o CSV e os relatórios HTML. Abra `functionalCoverageReport/grp0.html` dentro da pasta da simulação e selecione `occupancy_by_request` para ver os bins.
 
-Quero usar essa suíte como referência para refazer a verificação em UVM e comparar os resultados.
+## Verificação em UVM
+
+Reapliquei à mesma FIFO os cenários da suíte dirigida usando UVM 1.2. A sequência gera os pedidos, o driver aciona os sinais e o monitor envia ao scoreboard o que observou na interface. O scoreboard usa uma fila de referência para conferir os dados lidos e os flags a cada ciclo.
+
+O teste dirigido passou em 150 ciclos e reproduziu os contadores dos 12 bins do cruzamento ocupação × pedido. Também rodei cinco sementes da regressão em UVM, com 350 ciclos por semente e zero erros UVM. [Resultados e cobertura](evidencias/uvm/README.md)
+
+Rode os testes UVM a partir da raiz do repositório com o ambiente do Vivado carregado.
+
+```bash
+bash uvm/rodar.sh smoke
+bash uvm/rodar.sh dirigido
+bash uvm/rodar.sh aleatorio 10
+```
+
+O [guia do testbench UVM](uvm/README.md) descreve o fluxo dos dados e como repetir a regressão.
