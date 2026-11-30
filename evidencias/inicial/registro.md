@@ -1,5 +1,5 @@
 # FIFO síncrona de 8 posições × 8 bits
-Simulador do laboratório: AMD XSim 2024.2 em Ubuntu. Resultados obtidos nas execuções e capturas enviadas por Miguel.
+Simulador do laboratório: AMD XSim 2024.2 em Ubuntu. Resultados obtidos nas execuções e capturas enviadas.
 
 | Ensaio | Resultado observado | Evidência disponível |
 |---|---|---|
