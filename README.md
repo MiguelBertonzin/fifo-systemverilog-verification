@@ -22,7 +22,7 @@ A FIFO recebe pedidos de leitura e escrita e sinaliza o estado pelos flags `empt
 | Suíte dirigida ampliada | PASS em 150 ciclos | 12/12 (100%) |
 | Regressão | 5/5 PASS, 350 ciclos por execução | Relatórios individuais gerados pelo script |
 
-A porcentagem da tabela se refere aos 12 bins definidos para o cruzamento. Os ensaios foram feitos em simulação RTL no AMD XSim 2024.2, em Ubuntu. A coleta de 30/11/2026 reúne as capturas de antes e depois, os contadores por bin, os CSVs e os resultados exibidos no terminal. [Evidências da coleta](evidencias/2026-11-30/README.md)
+A porcentagem da tabela se refere aos 12 bins definidos para o cruzamento. Os ensaios foram feitos em simulação RTL no AMD XSim 2024.2, em Ubuntu. A coleta de reúne as capturas de antes e depois, os contadores por bin, os CSVs e os resultados exibidos no terminal. [Evidências da coleta](evidencias/2026-11-30/README.md)
 
 ## Como rodar
 
