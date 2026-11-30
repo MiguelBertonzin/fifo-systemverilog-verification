@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.jou
+*.wdb
+xsim.dir/
+xsim.covdb/
+/evidencias/baseline-*/
+/evidencias/dirigido-*/
+/evidencias/regressao-*/

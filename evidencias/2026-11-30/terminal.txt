@@ -1,0 +1,20 @@
+Trechos da saída enviada em 30/11/2026. Os caminhos foram abreviados para ficar relativos à raiz do projeto.
+
+$ python3 fifo-lab/rodar.py baseline
+Evidências: evidencias/baseline-lk7_tjdl
+directed: PASS, 45 ciclos
+Captura sugerida: occupancy_by_request no relatório grp0.html.
+
+$ python3 fifo-lab/rodar.py dirigido
+Evidências: evidencias/dirigido-2wjthe4p
+directed: PASS, 150 ciclos
+Captura sugerida: occupancy_by_request no relatório grp0.html.
+
+$ python3 fifo-lab/rodar.py regressao
+Evidências: evidencias/regressao-12h73l_p
+seed_10: PASS, 350 ciclos
+seed_20: PASS, 350 ciclos
+seed_30: PASS, 350 ciclos
+seed_40: PASS, 350 ciclos
+seed_50: PASS, 350 ciclos
+Captura sugerida: occupancy_by_request no relatório grp0.html.
