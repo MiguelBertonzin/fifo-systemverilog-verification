@@ -1,4 +1,4 @@
-Trechos da saída enviada em 30/11/2026. Os caminhos foram abreviados para ficar relativos à raiz do projeto.
+Trechos da saída. Os caminhos foram abreviados para ficar relativos à raiz do projeto.
 
 $ python3 fifo-lab/rodar.py baseline
 Evidências: evidencias/baseline-lk7_tjdl
